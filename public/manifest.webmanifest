@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "나의 머니룸 · 가계부",
+  "short_name": "머니룸",
+  "description": "카드, 통장, 가계부와 미래 지출 계획을 한곳에서 관리해요.",
+  "lang": "ko-KR",
+  "start_url": "./#dashboard",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f6f2",
+  "theme_color": "#6841ac",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
